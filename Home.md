@@ -1,5 +1,8 @@
 Welcome to the Sonic Rush BAC Tool wiki!
 
-> [[Using Tinke]]<br>
+# Tinke
+> [[Using Tinke]]
+
+# BAC Tool
 > [[User Interface]]<br>
 > [[Exporting]]
