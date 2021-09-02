@@ -4,5 +4,4 @@ Welcome to the Sonic Rush BAC Tool wiki!
 > [[Using Tinke]]
 
 # BAC Tool
-> [[User Interface]]<br>
-> [[Exporting]]
+> [[User Interface]]
