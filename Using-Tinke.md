@@ -10,3 +10,12 @@ You can find the latest version of tinke-ultimate on it's [repository](https://g
 When you open the executable, it will ask for you dumped game.<br>
 Once you open it, it will look something like this.
 
+![img_starttinke](https://github.com/chor64/Sonic-Rush-Bac-Tool/blob/master/img_starttinke.png)
+
+* **In Sonic Rush:** Most of the sprites seem to be on the act folder.
+* **In Sonic Colors:** They seem to be compressed in various folders and .narc
+* **In Sonic Rush Adv:** Not tested.
+
+You can preview a bac file directly on tinke, but only the first frame, and the size is not defined.
+To do so, you must click on the bac file and click on View on the sidebar;<br>
+Input multiples of two for the width in the preview window until the image appears right. (e.g: 8, 16, 32, 64, 128, etc).
