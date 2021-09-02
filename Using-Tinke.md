@@ -3,3 +3,10 @@
 [Tinke](https://github.com/pleonex/tinke) was discontinued by it's original author, pleonex, and its being continued by TBNSMB. [(tinke-ultimate)](https://github.com/TheBestNSMB/tinke-ultimate)
 
 So in this guide i'll be using tinke-ultimate.
+
+# Opening Tinke
+You can find the latest version of tinke-ultimate on it's [repository](https://github.com/TheBestNSMB/tinke-ultimate/releases)
+
+When you open the executable, it will ask for you dumped game.<br>
+Once you open it, it will look something like this.
+
